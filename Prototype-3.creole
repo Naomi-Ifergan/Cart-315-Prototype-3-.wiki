@@ -8,7 +8,9 @@ I have a few issues with the prototype as we speak. The first being the scoreboa
 * What is the goal of the game?
 
 Playtest Questions:
+
 (Keeping in mind that the score doesn’t work yet, the player can only do single jumps and the player doesn’t die when falling off the platform)
+
 # What do you think of the aesthetic of the game?
 # What would you change or add to the game?
 # How can I make the game more interesting when the player loses? In my wiki I mentioned adding a timer so the player must collect all cubes before the clock runs out or giving the player 3 tries and on the 3rd try the player dies when falling off the platform. What other ideas come to mind?
