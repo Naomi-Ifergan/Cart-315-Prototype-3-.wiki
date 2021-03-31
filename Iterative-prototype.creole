@@ -1,9 +1,11 @@
-Naomi Ifergan
-Cart 315
-March 31st 2021
 
-Prototype 4:
-“Platforms”
+
+**Prototype 4:**
+**“Platforms”**
+
+----
+
+
 
 	For my final project, I decided to continue my third prototype titled “Platforms”. Simple because it was more advanced and more creative than the first two and I thought it would be a great base for my final project. I enjoyed the overall experience both in creating it and playing it.
 	As I look back at my playtesting results for prototype 3, there are a few issues that need to be fixed. The first issue was the camera angle, now that I changed it, the player can see where the platforms are ahead of time. Whereas before it was hard to see where the platforms were located which caused players to miss the next platform when jumping. I changed it by simple moving the camera further back to allow the player to have a better view of what’s ahead.
@@ -17,7 +19,7 @@ When the clock runs out, it displays a ‘Game Over’ message which says to cli
 As I was fixing those issues, I realized that players need to click to start which isn’t obvious. Therefore I added that to the instructions so that players have a clear understanding on how to start the game.  
 Besides all the features I previously mentioned, I intend on adding sound for a better experience. I will also work on the aesthetic if time permits it as my current aesthetic is simple and neat. 
 
-Design Questions:
+**Design Questions:**
 * Is it possible to win the game before the clock runs out?
 * Does the camera angle allow players to see where to jump next?
 
