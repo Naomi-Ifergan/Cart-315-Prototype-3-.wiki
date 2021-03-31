@@ -28,7 +28,7 @@ Besides all the features I previously mentioned, I intend on adding sound for a 
 
 **Playtest Questions:**
 
-(Keep in mind that the score never resets when playing again which will be fixed for the final version of the project).
+(Keep in mind that the score never resets when playing again. This will be fixed for the final version of the project).
 
 # In my previous prototype, one of the main problems was the camera angle which challenged the players when it came to jumping from one platform to another as they were unable to see where the next platform was situated. How do you feel about the camera’s position now?
 #  What do you think of the timer? Do you think 4 minutes is sufficient time to complete the game? Why or why not? (Please answer both questions).
