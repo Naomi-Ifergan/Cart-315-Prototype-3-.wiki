@@ -19,12 +19,15 @@ When the clock runs out, it displays a ‘Game Over’ message which says to cli
 As I was fixing those issues, I realized that players need to click to start which isn’t obvious. Therefore I added that to the instructions so that players have a clear understanding on how to start the game.  
 Besides all the features I previously mentioned, I intend on adding sound for a better experience. I will also work on the aesthetic if time permits it as my current aesthetic is simple and neat. 
 
+
 **Design Questions:**
 * Is it possible to win the game before the clock runs out?
 * Does the camera angle allow players to see where to jump next?
 
 
+
 **Playtest Questions:**
+
 (Keep in mind that the score never resets when playing again which will be fixed for the final version of the project).
 
 # In my previous prototype, one of the main problems was the camera angle which challenged the players when it came to jumping from one platform to another as they were unable to see where the next platform was situated. How do you feel about the camera’s position now?
