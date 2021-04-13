@@ -7,7 +7,7 @@
 
 
 
-**Note: My computer does not support WebGL as I’ve said in class. Therefore this game needs to be downloaded and opened in Unity in order to play. Start the game by opening the “menu” scene! Also, I do want to mention that I was unable to fix one of my issues due to the fact that I was unable to get help. **
+**Note:** My computer does not support WebGL as I’ve said in class. Therefore this game needs to be downloaded and opened in Unity in order to play. Start the game by opening the “menu” scene! Also, I do want to mention that I was unable to fix one of my issues due to the fact that I was unable to get help. 
 
 
 **Final bug fixes**
