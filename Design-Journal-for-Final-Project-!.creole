@@ -1,0 +1,31 @@
+“Platforms”
+
+----
+
+
+
+
+**Note: My computer does not support WebGL as I’ve said in class. Therefore this game needs to be downloaded and opened in Unity in order to play. Start the game by opening the “menu” scene! Also, I do want to mention that I was unable to fix one of my issues due to the fact that I was unable to get help. **
+
+**Final bug fixes**
+
+	After getting feedback twice for this prototype, I was able to create a fully functional game. I kept in mind all the suggestions and advice I received over the last few weeks and made some changes by adding and removing features to make my game more enjoyable for my players. 
+
+	The first thing you’ll notice is a menu page that has 2 options to click on. The first being “play game” which redirects the player to my game scene titled “SampleScene”. The second is an instruction button that explains how to play the game. Originally, the instructions were displayed directly in the game scene throughout the duration of the game. I wanted to create a separate section for the instructions for it to look more clean and professional looking. Now when playing the game, players won’t be too distracted by the big instruction box. The only thing that’s displayed on screen is the timer and the score which is all the player needs. 
+
+	The next thing I did was…. you guessed it, I fixed the camera position once again! I also added a camera rotation which allows the players to hold the left button on the mouse to view the scene around them. This will allow players to see the platforms ahead of time. However, as I said in the instructions, I suggest my players avoid using this because it will give them a hard time playing the game. This feature is seen as cheating which is why it isn’t recommended to use. But if it’s used...beware!
+
+	I then removed the rotation on the walls as I received many complaints on it. Many said the rotating walls were distracting while the minority appreciated its uniqueness. Although I thought it was an interesting feature, I did think it was best to remove it since many did not enjoy it.
+
+	I also fixed the score since it wasn’t implemented in the last version. Now when players collect the purple cubes, they are aware of how many they collected and how many are left. However, I was unable to reset the score when players click “p” to play again. Unfortunately the only way to reset the score is to exit playmode on Unity. I did a fair amount of research and was unable to solve this issue. I also emailed twice for help but never got a response on time given that I had 1 week to fix this issue as it wasn’t an issue before.
+
+	Next, I adjusted the timer from 4 minutes to 2 minutes to challenge the players a lot more. In the previous versions, I was way too generous with the timer which allowed most players to win the game with almost 2 minutes to spare. By shortening the duration of the game, it definitely brings more excitement to the game. 
+
+	Lastly, I added background music that plays during the game. I put it on a loop for players to enjoy the music throughout the entire game. The music begins as soon as the “play game” button is clicked. This allows for a better experience for players since quiet games are quite boring if you ask me. 
+
+
+**Explaining elements in the game**
+
+I wanted to explain a few things about my game to have a better understanding of why I did what I did. The first thing is the placement of the purple cubes and the fact that some aren’t exactly at the same level as the platforms themselves. I wanted to place the cubes a bit further from the platform to add a bit more difficulty to the game. By doing this, the player has no choice but to jump into the air to collect some of the cubes. This causes the player to fall off the platforms and onto the water. The player will often fall off the platform when collecting certain cubes and for that I did not add a consequence because the game will then become an impossible mission. 
+
+Next, I wanted to make my game enjoyable while also keeping the difficulty level to a medium. With that being said, I added a hint in the instructions that informs the player to use shadows to their advantage. Using the shadows allows the players to understand how close or far the objects and the platforms are from one another. For example, the player will know when it’s time to jump onto the next platform when the player’s shadow and the platform’s shadow merge. I did not explain this in the instructions because I did not want to give away tips and tricks to win the game.
