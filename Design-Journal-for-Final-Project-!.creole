@@ -7,7 +7,7 @@
 
 
 
-**Note:** My computer does not support WebGL as I’ve said in class. Therefore this game needs to be downloaded and opened in Unity in order to play. Start the game by opening the “menu” scene! Also, I do want to mention that I was unable to fix one of my issues due to the fact that I was unable to get help. 
+**Note:** My computer does not support WebGL as I’ve said in class. Therefore this game needs to be downloaded and opened in Unity in order to play. Start the game by opening the “menu” scene! 
 
 
 **Final bug fixes**
@@ -21,7 +21,7 @@
 
 	I then removed the rotation on the walls as I received many complaints on it. Many said the rotating walls were distracting while the minority appreciated its uniqueness. Although I thought it was an interesting feature, I did think it was best to remove it since many did not enjoy it.
 
-	I also fixed the score since it wasn’t implemented in the last version. Now when players collect the purple cubes, they are aware of how many they collected and how many are left. However, I was unable to reset the score when players click “p” to play again. Unfortunately the only way to reset the score is to exit playmode on Unity. I did a fair amount of research and was unable to solve this issue. I also emailed twice for help but never got a response on time given that I had 1 week to fix this issue as it wasn’t an issue before.
+	I also fixed the score since it wasn’t implemented in the last version. Now when players collect the purple cubes, they are aware of how many they collected and how many are left. 
 
 	Next, I adjusted the timer from 4 minutes to 2 minutes to challenge the players a lot more. In the previous versions, I was way too generous with the timer which allowed most players to win the game with almost 2 minutes to spare. By shortening the duration of the game, it definitely brings more excitement to the game. 
 
